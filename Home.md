@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://www.hbc333.com/data/out/190/47199326-profile-pictures.png)
+![](http://www.nettitieto.fi/upload/Image/tuotekuvat2015/nettitieto_ohjelmistosuunnittelu.png?934072)
 
 
 ### Tiedot

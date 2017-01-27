@@ -42,9 +42,10 @@
 
 [asiakasprofiili1](asiakasprofiili1)
 ***
-
 [asiakasprofiili2](asiakasprofiili2)
+***
 [asiakasprofiili3](asiakasprofiili3)
+***
 [asiakasprofiili4](asiakasprofiili4)
 
 

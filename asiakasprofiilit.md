@@ -1,8 +1,8 @@
-# Profiili Konna
+# Profiili Hackerman
 
 Keksi näitä lisää!
 
-![](http://vignette4.wikia.nocookie.net/disney/images/c/c5/76-67.jpg/revision/latest?cb=20140806115956&path-prefix=fi)
+![](https://pbs.twimg.com/profile_images/700753841495486464/aJgO79C9.png)
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 

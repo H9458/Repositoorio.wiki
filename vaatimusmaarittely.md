@@ -39,7 +39,11 @@
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+
 [asiakasprofiili1](asiakasprofiili1)
+[asiakasprofiili2](asiakasprofiili2)
+[asiakasprofiili3](asiakasprofiili3)
+[asiakasprofiili4](asiakasprofiili4)
 
 
 ## Sidosryhmäkuva (Stakeholder map)

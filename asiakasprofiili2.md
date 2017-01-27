@@ -1,4 +1,4 @@
-# Profiili X
+# Profiili opiskelija
 
 Keksi näitä lisää!
 

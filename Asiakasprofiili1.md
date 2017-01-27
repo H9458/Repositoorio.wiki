@@ -2,7 +2,7 @@
 
 Keksi näitä lisää!
 
-![](http://vignette2.wikia.nocookie.net/disney/images/f/fc/Kovanaama_DuckTales_Remastered.jpg/revision/latest?cb=20140804132720&path-prefix=fi)
+![](http://vignette4.wikia.nocookie.net/disney/images/c/c5/76-67.jpg/revision/latest?cb=20140806115956&path-prefix=fi)
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 

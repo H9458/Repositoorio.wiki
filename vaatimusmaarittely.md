@@ -36,6 +36,7 @@
 
 ## Asiakastarina
 
+TÄHÄN HIENO KUVA MITEN OPISKELIJA ETENEE SOVELLUSTA KÄYTETTÄESSÄ
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)

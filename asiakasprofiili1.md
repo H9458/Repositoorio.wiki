@@ -15,7 +15,7 @@
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Asiakas
 
 ### Välineet ja vehkeet:
 

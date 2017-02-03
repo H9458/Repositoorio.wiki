@@ -47,6 +47,8 @@
 [asiakasprofiili3](asiakasprofiili3)
 ***
 [asiakasprofiili4](asiakasprofiili4)
+***
+[asiakasprofiili5](asiakasprofiili5)
 
 
 ## Sidosryhmäkuva (Stakeholder map)

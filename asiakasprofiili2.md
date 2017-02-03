@@ -4,21 +4,18 @@ Keksi näitä lisää!
 
 ![](https://pbs.twimg.com/profile_images/700753841495486464/aJgO79C9.png)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Hackerman
+  * Koodinimellä tunnettu Hackerman on X vuotias. 
+  * Hänestä ei tiedetä muuta kuin, että hän haluaa keinolla millä hyvänsä rikkoa/kaataa järjestelmän. 
 
-  * Arvo: Uskalikot, vaikuttajat
+  * Arvo: Tuhoaja, "Above the law"
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+ Uhkatekijä
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+ Kotona hänellä on pelit ja vehkeet, joilla tehdä hyökkäyksiä järjestelmää vastaan.
 

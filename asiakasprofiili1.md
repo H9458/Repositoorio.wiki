@@ -2,8 +2,6 @@
 
 # Profiili Opiskelija
 
-Keksi näitä lisää!
-
 ![](http://www.clipartkid.com/images/46/student-at-desk-rL0dVr-clipart.png)
 
   * Otto Opiskelija

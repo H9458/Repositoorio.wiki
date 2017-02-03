@@ -40,15 +40,15 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[asiakasprofiili1](asiakasprofiili1)
+[asiakasprofiili1](asiakasprofiili1 (Opiskelija))
 
-[asiakasprofiili2](asiakasprofiili2)
+[asiakasprofiili2](asiakasprofiili2 (Hackerman))
 
-[asiakasprofiili3](asiakasprofiili3)
+[asiakasprofiili3](asiakasprofiili3 (Opettaja #1))
 
-[asiakasprofiili4](asiakasprofiili4)
+[asiakasprofiili4](asiakasprofiili4 (Opettaja #2))
 
-[asiakasprofiili5](asiakasprofiili5)
+[asiakasprofiili5](asiakasprofiili5 (Rahoittaja))
 
 
 ## Sidosryhmäkuva (Stakeholder map)

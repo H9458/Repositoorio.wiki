@@ -50,6 +50,7 @@
 
 [asiakasprofiili5 (Rahoittaja)](asiakasprofiili5)
 
+[asiakasprofiili6 (Tilaaja)](asiakasprofiili6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 

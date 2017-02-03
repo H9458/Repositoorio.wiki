@@ -53,7 +53,7 @@
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![https://imgur.com/BRQIffR]()
+![](https://imgur.com/BRQIffR)
 
 
 

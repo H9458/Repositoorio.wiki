@@ -2,7 +2,7 @@
 
 # Profiili Tilaaja
 
-![](http://artistsvalley.com/images/icons/Financial%20Accounting%20Icons/Financer/256x256/Financer.jpg)
+![](http://www.900foot.com/images/plump_boss_idea.jpg)
 
   * Mr. Timo Työnantaja
   * Timo on 37 vuotias työnjohtaja. 

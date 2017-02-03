@@ -8,12 +8,11 @@ Keksi näitä lisää!
 
   * Otto Opiskelija
   * Otto on 22 vuotias IT-alan opiskelija. 
-  * Hän opiskelee JAMKissa. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Hän opiskelee JAMKissa. Hän erikoistui kyberturvallisuus puolelle. Otto harrastaa ohjelmointia ja tietokonepelejä.
+    Hän asuu Jyväskylässä opiskelija-asunnossa.
 
-  * Arvo: Uskalikot, vaikuttajat
+
+  * Arvo: PC master-race, käyttäjä
 
 
 ### Ryhmä/segmentti:
@@ -22,5 +21,5 @@ Mahdollinen asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hirmumylly, joka pyörittää peliä kuin peliä max asetuksilla 60 fps. Harrastusmielessä on tehnyt myös joitain scriptejä.
 

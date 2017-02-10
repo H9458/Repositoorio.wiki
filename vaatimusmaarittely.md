@@ -73,7 +73,7 @@
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Järjestelmä vaatii käyttäjää kirjautumaan koulun tunnuksillaan |
-| GENREQ002 | Kirjautuminen lähettää käyttäjän sähköpostiin varmistuskoodin, joka pitää syöttää, jotta kirjautuminen onnistuu | 
+| GENREQ002 | Järjestelmään kirjautuminen/rekisteröityminen lähettää käyttäjän sähköpostiin varmistuskoodin | 
 | GENREQ003 | Vaatimus? | 
 | GENREQ004 | Vaatimus? | 
 | GENREQ005 | Vaatimus? |

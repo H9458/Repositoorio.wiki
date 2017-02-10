@@ -131,7 +131,7 @@
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Nettisivu käyttää salattua yhteyttä |
-| REQ00x | Vaatimus? |
+| REQ00x | Varmistuskoodi sähköpostiin kirjautuessa järjestelmään |
 | REQ00x | Vaatimus? | 
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
@@ -143,8 +143,8 @@
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Palvelun pitää tukea eri web-selaimia (Chrome,Firefox,Explorer) | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? |
+| REQ00x | Palvelun pitää tukea eri web-selaimia (Chrome,Firefox,Explorer) |
+| REQ00x | Nettisivun pitää skaalautua käytettävän laitteen näytön mukaan |
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |

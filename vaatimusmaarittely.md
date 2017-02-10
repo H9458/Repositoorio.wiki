@@ -37,7 +37,7 @@
 ## Asiakastarina
 
 TÄHÄN HIENO KUVA MITEN OPISKELIJA ETENEE SOVELLUSTA KÄYTETTÄESSÄ
-![]()
+![](http://i.imgur.com/rwDCkEs.png)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 

@@ -73,7 +73,7 @@
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Järjestelmä vaatii käyttäjää kirjautumaan koulun tunnuksillaan |
-| GENREQ002 | Vaatimus? | 
+| GENREQ002 | Kirjautuminen lähettää käyttäjän sähköpostiin varmistuskoodin, joka pitää syöttää, jotta kirjautuminen onnistuu | 
 | GENREQ003 | Vaatimus? | 
 | GENREQ004 | Vaatimus? | 
 | GENREQ005 | Vaatimus? |
@@ -109,7 +109,7 @@
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? |
+| REQ00x | Nettisivu latautuu alle 5 sekunnissa |
 | REQ00x | Vaatimus? | 
 | REQ00x | Vaatimus? |
 
@@ -130,7 +130,7 @@
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? |
+| REQ00x | Nettisivu käyttää salattua yhteyttä |
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? | 
 | REQ00x | Vaatimus? |

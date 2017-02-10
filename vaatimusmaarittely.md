@@ -70,13 +70,13 @@
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Järjestelmä vaatii käyttäjää kirjautumaan koulun tunnuksillaan | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Järjestelmä vaatii käyttäjää kirjautumaan koulun tunnuksillaan |
+| GENREQ002 | Vaatimus? | 
+| GENREQ003 | Vaatimus? | 
+| GENREQ004 | Vaatimus? | 
+| GENREQ005 | Vaatimus? |
 
 
 
@@ -143,7 +143,7 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Palvelun pitää tukea eri web-selaimia (Chrome,Firefox,Explorer) | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 

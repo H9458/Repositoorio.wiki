@@ -91,13 +91,13 @@
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Vaatimus? | 
+| REQ002 | Vaatimus? | 
+| REQ003 | Vaatimus? |
+| REQ004 | Vaatimus? |
+| REQ005 | Vaatimus? | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -107,47 +107,47 @@
 ### Suorituskyky? (Performance)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? |
 
 ### Luotettavuus?
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? | 
 
 
 ### Tietoturva?
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? | 
 
 ### Käytettävyys
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Palvelun pitää tukea eri web-selaimia (Chrome,Firefox,Explorer) | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
 
 
 ## Palvelu MockUp-prototyyppi
@@ -195,13 +195,13 @@
 
 ### Ylläpito (Maintenance)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? |
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
@@ -214,13 +214,13 @@ ER-kaavio
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? |
 
 
 

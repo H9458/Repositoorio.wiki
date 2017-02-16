@@ -93,7 +93,7 @@
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | 
+| REQ001 | Palveluu vaatii toimiakseen voimassa olevat JAMKin tunnukset | 
 | REQ002 | Vaatimus? | 
 | REQ003 | Vaatimus? |
 | REQ004 | Vaatimus? |

@@ -6,8 +6,7 @@
 
   * Mr. Timo Työnantaja
   * Timo on 37 vuotias työnjohtaja. 
-  * Hän etsii hyviä työntekijöitä, jotka toisivat uutta osaamista hänen työtiimiinsä. Nyt hän toimii X-firmassa         
-    työnjohtajana. Hän harrastaa autoja. Hänellä on 10-vuotias poika, jonka unelmana on seurata isän jalanjälkiä.
+  * Hän etsii hyviä työntekijöitä, jotka toisivat uutta osaamista hänen työtiimiinsä. Nyt hän toimii X-firmassa                 työnjohtajana. Hän harrastaa autoja. Hänellä on 10-vuotias poika, jonka unelmana on seurata isän jalanjälkiä.
 
   * Arvo: osallinen, vaikuttaja
 

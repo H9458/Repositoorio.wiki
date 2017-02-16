@@ -5,7 +5,8 @@
 ![](http://artistsvalley.com/images/icons/Financial%20Accounting%20Icons/Financer/256x256/Financer.jpg)
 
   * Mr. Isokukkaro
-  * Mr. Isokukkaro on 55 vuotias bisnesmies. 
+  * Mr. Isokukkaro on 55 vuotias bisnesmies.
+  * Hän ei osaa suomen kieltä. 
   * Hän etsii hyviä ideoita, jotka toisivat lisää paksuutta hänen lompakolleensa. Nyt hän toimii X-firman        
     toimitusjohtajana. Hän harrastaa sijoittamista.
     Hän omistaa useita asuntoja ympäri maata. Työn takia hän on paljon reissussa.

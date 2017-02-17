@@ -95,8 +95,8 @@
 |:-:|:-:|:-:|:-:|
 | REQ001 | Palveluu vaatii toimiakseen voimassa olevat JAMKin tunnukset | 
 | REQ002 | Palvelusta pitää olla myös englannin kielinen versio | 
-| REQ003 | Vaatimus? |
-| REQ004 | Vaatimus? |
+| REQ003 | Salasana pitää pystyä palauttamaan |
+| REQ004 | Käyttäjän pitää tehdä tunnus (opiskelijatunnuksellaan) |
 | REQ005 | Vaatimus? | 
 
 

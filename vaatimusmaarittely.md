@@ -155,7 +155,7 @@
 
 
 
-[](https://www.fluidui.com/editor/live/preview/p_mMIUdTW6UyVLSrb8L9QQ2DXzT9ROnhvy.1487322927709)
+[Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_mMIUdTW6UyVLSrb8L9QQ2DXzT9ROnhvy.1487322927709)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)

@@ -94,7 +94,7 @@
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Palveluu vaatii toimiakseen voimassa olevat JAMKin tunnukset | 
-| REQ002 | Vaatimus? | 
+| REQ002 | Palvelusta pitää olla myös englannin kielinen versio | 
 | REQ003 | Vaatimus? |
 | REQ004 | Vaatimus? |
 | REQ005 | Vaatimus? | 

@@ -155,7 +155,7 @@
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+[](https://www.fluidui.com/editor/live/preview/p_mMIUdTW6UyVLSrb8L9QQ2DXzT9ROnhvy.1487322927709)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)

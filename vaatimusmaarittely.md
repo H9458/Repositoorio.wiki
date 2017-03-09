@@ -23,11 +23,11 @@
 
 
 ### Palvelukuvaus
-
+Suunnitellaan lopputyön arvinointityökalu
 
 
 ### Vaatimusmäärittelytyön tilaaja
-
+Karo Saharinen
 
 
 ### Vaatimusmäärittelyn toimittaja

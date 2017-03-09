@@ -84,7 +84,7 @@
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![]()
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)

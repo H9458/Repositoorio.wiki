@@ -97,7 +97,7 @@ Karo Saharinen
 | REQ002 | Palvelusta pitää olla myös englannin kielinen versio | 
 | REQ003 | Salasana pitää pystyä palauttamaan |
 | REQ004 | Käyttäjän pitää tehdä tunnus (opiskelijatunnuksellaan) |
-| REQ005 | Vaatimus? | 
+| REQ005 | Opinnäytteen pitää olla pdf-muodossa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)

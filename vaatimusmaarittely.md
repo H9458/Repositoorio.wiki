@@ -88,6 +88,10 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 [Use Case1](Use Case1)
 
+![](*INSERT IMAGE HERE)
+
+[Use Case2](Use Case2)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 

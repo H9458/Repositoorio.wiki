@@ -84,7 +84,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 
-![]()
+![](http://i.imgur.com/uJoYSNP.png)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)

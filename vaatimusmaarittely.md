@@ -102,7 +102,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 | REQ002 | Palvelusta pitää olla myös englannin kielinen versio | 
 | REQ003 | Salasana pitää pystyä palauttamaan |
 | REQ004 | Käyttäjän pitää tehdä tunnus (opiskelijatunnuksellaan) |
-| REQ005 | Opinnäytteen pitää olla pdf-muodossa | 
+| REQ005 | Opinnäytteen pitää pystyä lukemaan myös suoraan selaimelta | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)

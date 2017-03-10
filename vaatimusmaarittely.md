@@ -35,7 +35,7 @@ Karo Saharinen
 
 
 ## Asiakastarina
-
+Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskelijatunnuksillaan. Tämän jälkeen hän kirjautuu sisään tunnuksillaan ja palauttaa opinnäytetyönsä. Opiskelija jää odottamaan tuloksia ja korjaa mahdolliset virheet jos tarkastajat näin huomauttavat. Tämä toistuu niin kauan kunnes työ menee läpi.
 ![](http://i.imgur.com/rwDCkEs.png)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)

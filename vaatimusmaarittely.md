@@ -60,7 +60,7 @@ Karo Saharinen
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://imgur.com/a/K8vA8)
+![](http://i.imgur.com/d0gLy8f.png)
 
 
 

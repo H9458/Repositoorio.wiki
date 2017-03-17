@@ -1,11 +1,10 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Käyttäjätilin luonti
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Oppilas luo käyttäjätunnuksen palveluun syöttämällä oman opiskelijanumeron ja valitsemansa salasanan vaadittuihin kenttiin.
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
@@ -18,9 +17,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Oman turvallisuuden kannalta haluan että salasana vaatii isoja ja pieniä kirjaimia sekä numeroita ja on vähintään 8 merkkiä pitkä.
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -29,17 +26,17 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä saa tunnuksen luonnin jälkeen viestin sähköpostiin
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* Käytössä on salattu yhteys
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* 
 
 
 ### Ominaisuuuteen liittyävät testitapaukset

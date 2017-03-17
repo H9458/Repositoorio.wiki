@@ -71,7 +71,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | GENREQ001 | Järjestelmä vaatii käyttäjää kirjautumaan koulun tunnuksillaan |
 | GENREQ002 | Järjestelmään kirjautuminen/rekisteröityminen lähettää käyttäjän sähköpostiin varmistuskoodin | 
 | GENREQ003 | Vaatimus? | 
@@ -100,7 +100,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ001 | Palveluu vaatii toimiakseen voimassa olevat JAMKin tunnukset | 
 | REQ002 | Palvelusta pitää olla myös englannin kielinen versio | 
 | REQ003 | Salasana pitää pystyä palauttamaan |
@@ -116,7 +116,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Nettisivu latautuu alle 5 sekunnissa |
 | REQ00x | Vaatimus? | 
 | REQ00x | Vaatimus? |
@@ -126,7 +126,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? | 
@@ -137,7 +137,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Nettisivu käyttää salattua yhteyttä |
 | REQ00x | Varmistuskoodi sähköpostiin kirjautuessa järjestelmään |
 | REQ00x | Vaatimus? | 
@@ -150,7 +150,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Palvelun pitää tukea eri web-selaimia (Chrome,Firefox,Explorer) |
 | REQ00x | Nettisivun pitää skaalautua käytettävän laitteen näytön mukaan |
 | REQ00x | Vaatimus? |
@@ -196,7 +196,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 ### Ylläpito (Maintenance)
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |

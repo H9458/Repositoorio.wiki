@@ -32,12 +32,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Käytössä on salattu yhteys
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* 
-
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
@@ -55,4 +49,4 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty | - |

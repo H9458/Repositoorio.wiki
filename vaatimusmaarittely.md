@@ -92,6 +92,9 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 [Use Case2](Use Case2)
 
+## Touchpoint
+![](http://i.imgur.com/SqroYje.png)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 

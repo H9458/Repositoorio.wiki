@@ -86,7 +86,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 ![](http://i.imgur.com/uJoYSNP.png)
 
-[Use Case1] (Use Case1)
+[Use Case1](Use Case1)
 
 ![](*INSERT IMAGE HERE)
 

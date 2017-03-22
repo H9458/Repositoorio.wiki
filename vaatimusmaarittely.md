@@ -109,9 +109,8 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Nettisivu latautuu alle 5 sekunnissa |
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? |
+| REQ001S | Nettisivu latautuu alle 5 sekunnissa |
+| REQ002S | Tukee 1000 samanaikaista käyttäjää | 
 
 ### Luotettavuus?
 
@@ -119,9 +118,9 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? | 
+| REQ001L |Tiedostoista on varmuuskopoita fyysisesti eri paikassa olevalla koneella |
+
+
 
 
 ### Tietoturva?
@@ -130,12 +129,9 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Nettisivu käyttää salattua yhteyttä |
-| REQ00x | Varmistuskoodi sähköpostiin kirjautuessa järjestelmään |
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? | 
+| REQ001T | Nettisivu käyttää salattua yhteyttä |
+| REQ002T | Varmistuskoodi sähköpostiin kirjautuessa järjestelmään |
+| REQ003T | Profiilin tietoja ei voi muuttaa JAMK:in verkon ulkopuolelta | 
 
 ### Käytettävyys
 
@@ -143,11 +139,8 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Palvelun pitää tukea eri web-selaimia (Chrome,Firefox,Explorer) |
-| REQ00x | Nettisivun pitää skaalautua käytettävän laitteen näytön mukaan |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
+| REQ001K | Palvelun pitää tukea eri web-selaimia (Chrome,Firefox,Explorer) |
+| REQ002K | Nettisivun pitää skaalautua käytettävän laitteen näytön mukaan |
 
 
 ## Palvelu MockUp-prototyyppi

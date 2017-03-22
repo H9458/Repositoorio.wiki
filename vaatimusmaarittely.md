@@ -84,18 +84,6 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 ## Touchpoint
 ![](http://i.imgur.com/SqroYje.png)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| GENREQ001 | Järjestelmä vaatii käyttäjää kirjautumaan koulun tunnuksillaan |
-| GENREQ002 | Järjestelmään kirjautuminen/rekisteröityminen lähettää käyttäjän sähköpostiin varmistuskoodin | 
-| GENREQ003 | Vaatimus? | 
-| GENREQ004 | Vaatimus? | 
-| GENREQ005 | Vaatimus? |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
@@ -108,6 +96,8 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 | REQ003 | Salasana pitää pystyä palauttamaan |
 | REQ004 | Käyttäjän pitää tehdä tunnus (opiskelijatunnuksellaan) |
 | REQ005 | Opinnäytteen pitää pystyä lukemaan myös suoraan selaimelta | 
+| REQ006 |Järjestelmä vaatii käyttäjää kirjautumaan koulun tunnuksillaan | 
+| REQ007 | Järjestelmään kirjautuminen/rekisteröityminen lähettää käyttäjän sähköpostiin varmistuskoodin | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)

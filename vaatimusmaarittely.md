@@ -169,38 +169,12 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 | 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![]()
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? |
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![]()
-
-
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? | 
 | REQ00x | Vaatimus? | 
@@ -224,7 +198,7 @@ ER-kaavio
 *Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
+|:-:|:-:|:-:|
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
 | - | -  | - | 

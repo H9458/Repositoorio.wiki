@@ -7,14 +7,6 @@
 Oppilas luo käyttäjätunnuksen palveluun syöttämällä oman opiskelijanumeron ja valitsemansa salasanan vaadittuihin kenttiin.
 
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-
-
 ### Mahdolliset käyttäjätarinat (User Storys)
 
 * "Oman turvallisuuden kannalta haluan että salasana vaatii isoja ja pieniä kirjaimia sekä numeroita ja on vähintään 8 merkkiä pitkä." [-Opiskelija](https://github.com/H9458/Repositoorio/wiki/asiakasprofiili1)

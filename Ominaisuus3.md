@@ -1,4 +1,4 @@
-# Ominaisuus2 Työn palautus
+# Ominaisuus3 Työn palautus
 * Status Ehdotus
 
 ### Kuvaus

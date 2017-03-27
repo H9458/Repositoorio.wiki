@@ -95,10 +95,12 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 | REQ005 | Opinnäytteen pitää pystyä lukemaan myös suoraan selaimelta | 
 | REQ006 |Järjestelmä vaatii käyttäjää kirjautumaan koulun tunnuksillaan | 
 | REQ007 | Järjestelmään kirjautuminen/rekisteröityminen lähettää käyttäjän sähköpostiin varmistuskoodin | 
+| REQ008 | Oppilaan pitää pystyä myös poistamaan oma opinnäytteensä | 
+| REQ009 | Järjestelmä pitää muistissa eri versiot opinnäytteestä | 
+| REQ010 | Järjestelmä ilmoittaa opettajalle kun työ on palautettu ja valmis arvioitavaksi | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
 
 
 ### Suorituskyky? (Performance)

@@ -75,6 +75,16 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 ## Touchpoint
 ![](http://i.imgur.com/SqroYje.png)
 
+### Testit
+
+
+| Id | Testin kuvaus |
+|:-:|:-:|
+| TT001 | Sisäänkirjautuminen |
+| TT002 | Kielen vaihto | 
+| TT003 | Opinnäytteen palautus | 
+| TT004 | Taaksepäin liikkuminen | 
+| TT005 | Uloskirjautuminen | 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 

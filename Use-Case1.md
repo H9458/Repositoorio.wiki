@@ -5,7 +5,7 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja on palauttamassa sitä arvi
 
 ### Käyttötapauksen kuvaus
   * 1.Oppilas menee arviointityökalun verkkosivuille
-  * 2.ppilas kirjautuu sisään palveluun
+  * 2.Oppilas kirjautuu sisään palveluun
   * 3.Hän palauttaa oman opinnäytteensä työkaluunn
 
 ### Poikkeukset

@@ -1,5 +1,3 @@
-# Use Case1
-
 ## Use Case1 -Opinnäytetyön palautus
 Opiskelija on saanut opinnäytetyönsä valmiiksi ja on palauttamassa sitä arviointityökaluun.
 

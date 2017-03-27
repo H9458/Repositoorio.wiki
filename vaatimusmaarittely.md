@@ -72,19 +72,20 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 [Use Case2 -arviointi](https://github.com/H9458/Repositoorio/wiki/Use-Case2)
 
-## Touchpoint
-![](http://i.imgur.com/SqroYje.png)
-
 ### Testit
 
 
 | Id | Testin kuvaus |
 |:-:|:-:|
-| TT001 | Sisäänkirjautuminen |
-| TT002 | Kielen vaihto | 
-| TT003 | Opinnäytteen palautus | 
-| TT004 | Taaksepäin liikkuminen | 
-| TT005 | Uloskirjautuminen | 
+| [TT001](Testi1) | Sisäänkirjautuminen |
+| [TT002](Testi2) | Kielen vaihto | 
+| [TT003](Testi3) | Opinnäytteen palautus | 
+| [TT004](Testi4) | Taaksepäin liikkuminen | 
+| [TT005](Testi5) | Uloskirjautuminen | 
+
+## Touchpoint
+![](http://i.imgur.com/SqroYje.png)
+
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 

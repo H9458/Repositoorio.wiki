@@ -140,3 +140,5 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 [Ominaisuus1](Ominaisuus1)
+[Ominaisuus2](Ominaisuus2)
+[Ominaisuus3](Ominaisuus3)

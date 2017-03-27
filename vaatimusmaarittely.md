@@ -75,11 +75,11 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 ![](http://i.imgur.com/uJoYSNP.png)
 
-[Use Case1] (Use Case1)
+[Use Case1](https://github.com/H9458/Repositoorio/wiki/Use-Case1)
 
 ![](http://i.imgur.com/zs1d3Cw.png)
 
-[Use Case2] (Use Case2)
+[Use Case2](https://github.com/H9458/Repositoorio/wiki/Use-Case2)
 
 ## Touchpoint
 ![](http://i.imgur.com/SqroYje.png)

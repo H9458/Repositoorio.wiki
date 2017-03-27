@@ -17,7 +17,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* Oman turvallisuuden kannalta haluan että salasana vaatii isoja ja pieniä kirjaimia sekä numeroita ja on vähintään 8 merkkiä pitkä. [Oppilas](https://github.com/H9458/Repositoorio/wiki/asiakasprofiili1)
+* "Oman turvallisuuden kannalta haluan että salasana vaatii isoja ja pieniä kirjaimia sekä numeroita ja on vähintään 8 merkkiä pitkä." [-Opiskelija](https://github.com/H9458/Repositoorio/wiki/asiakasprofiili1)
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 

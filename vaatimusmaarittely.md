@@ -18,7 +18,6 @@
 
 
 
-
 ### Palvelukuvaus
 Suunnitellaan lopputyön arvinointityökalu
 
@@ -62,12 +61,7 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 
-
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
-
 
 
 ![](http://i.imgur.com/uJoYSNP.png)
@@ -83,7 +77,6 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
 
 
 | Id | Vaatimuksen kuvaus |
@@ -114,16 +107,13 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 ### Luotettavuus?
 
 
-
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ001L |Tiedostoista on varmuuskopoita fyysisesti eri paikassa olevalla koneella |
 
 
 
-
 ### Tietoturva?
-
 
 
 | Id | Vaatimuksen kuvaus |
@@ -135,7 +125,6 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 ### Käytettävyys
 
 
-
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ001K | Palvelun pitää tukea eri web-selaimia (Chrome,Firefox,Explorer) |
@@ -145,63 +134,9 @@ Opiskelija menee arviointityökalun nettisivulle ja luo sinne profiilin opiskeli
 ## Palvelu MockUp-prototyyppi
 
 
-
-
 [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_mMIUdTW6UyVLSrb8L9QQ2DXzT9ROnhvy.1487325194312)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-
-
 [Ominaisuus1](Ominaisuus1)
-
-
-
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? |
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
-
-
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
-
-

@@ -1,0 +1,42 @@
+# Ominaisuus2 Kielen vaihtaminen
+* Status Ehdotus
+
+### Kuvaus
+
+Käyttäjä vaihtaa sivun kieltä oikeassa yläkulmassa olevasta painikkeesta.
+
+### Mahdolliset käyttäjätarinat (User Storys)
+
+* "Oman turvallisuuden kannalta haluan että salasana vaatii isoja ja pieniä kirjaimia sekä numeroita ja on vähintään 8 merkkiä pitkä." [-Opiskelija](https://github.com/H9458/Repositoorio/wiki/asiakasprofiili1)
+
+### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+
+![](http://i.imgur.com/ZPo6hYH.png)
+
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Käyttäjä saa tunnuksen luonnin jälkeen viestin sähköpostiin
+
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Käytössä on salattu yhteys
+
+### Ominaisuuuteen liittyävät testitapaukset
+
+| Testi  | Testin lähde  | Kuka vastaa  |
+|:-: | :-:|:-:|
+| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
+| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
+| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
+| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+
+
+###  Aikataulu
+
+| Status | |
+|:----:|:----:|
+| Hyväksytty | - |

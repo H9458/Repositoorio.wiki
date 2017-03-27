@@ -11,7 +11,7 @@ Käyttäjä vaihtaa sivun kieltä oikeassa yläkulmassa olevasta painikkeesta.
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](http://i.imgur.com/ZPo6hYH.png)
+![](http://i.imgur.com/tFpf5KQ.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset

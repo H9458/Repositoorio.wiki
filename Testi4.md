@@ -8,40 +8,32 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Pysyykö nettisivu kasassa jos liikutaan välillä taaksepäin
 
-### Lähde testille
-
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Pitää olla kirjauduttu sisään palveluun
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Liiku seuraavalle sivulle
+ 2. Paina takaisin painiketta
+ 3. Katso hajosiko sivu
+ 4. Toista x kertaa
+ 
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+Nettisivu latautuu maks. 5sekunnissa
 
 ### Testin lopputilanne (End-State)
-
+Nettisivu ei hajonnut taaksepäin liikkuessa
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Toimii
+

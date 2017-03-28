@@ -27,7 +27,7 @@ Käyttäjä vaihtaa sivun kieltä oikeassa yläkulmassa olevasta painikkeesta.
 
 | Testi  |
 |:-: |
-| [Testi3](https://github.com/H9458/Repositoorio/wiki/Testi2)  |
+| [Testi2](https://github.com/H9458/Repositoorio/wiki/Testi2)  |
 
 
 ###  Aikataulu

@@ -8,40 +8,31 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-
-### Lähde testille
-
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+Pystyykö järjestelmään palauttamaan tiedostoja
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Kirjauduttu sisään palveluun ja palautussivu auki
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Vedä tiedosto palautusikkunaan ja palauta
+ 2. Poista tiedosto ikkunasta
+ 3. Etsi tiedosto koneelta ja palauta
+ 4. Poista tiedosto ikkunasta
+ 5. Toista x kertaa
+
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+Tiedoston maksimikoko on 100MB
 
 ### Testin lopputilanne (End-State)
-
+Tiedosto on palautusikkunassa
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Tiedosto tallentui onnistuneesti

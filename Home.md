@@ -13,7 +13,7 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Slack: h9458 / Github H9458
-* Versionumero 0.1
+* Versionumero 0.5
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 

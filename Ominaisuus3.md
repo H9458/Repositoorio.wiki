@@ -25,9 +25,9 @@ Oppilas lataa opinnäytteensä järjestelmään.
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
-| Testi  | Testin lähde  | Kuka vastaa  |
-|:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/H9458/Repositoorio/wiki/Testi3)  | Use Case 1  |  |
+| Testi  |
+|:-: |
+| [Testi3](https://github.com/H9458/Repositoorio/wiki/Testi3)  |
 
 
 

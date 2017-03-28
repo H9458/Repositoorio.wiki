@@ -7,41 +7,28 @@
   * Luontipvm : 27.03.2017
 
 ### Testitapauksen kuvaus
-
-Mitä pyritään tarkistamaan/testaamaan?
-
-### Lähde testille
-
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+Testataan toimiiko sivujen vaihtaminen eri kielelle oikein
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Pitää olla kirjauduttu sisään järjestelmään 
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Paina oikeasta yläkulmasta löytyvaa EN-painiketta 
+ 1. Vaihda kieli takaisin suomeksi painamalla FI-painiketta
+ 1. Toista x kertaa 
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+Sivu lataa hetken kielen vaihtamisen jälkeen
 
 ### Testin lopputilanne (End-State)
-
+Sivu on pysynyt samana ja teksti vain vaihtanut kieltä
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Käännös toimii oikein

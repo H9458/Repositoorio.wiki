@@ -8,40 +8,31 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Toimiiko uloskirjautuminen
 
-### Lähde testille
-
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Kirjauduttu sisään palveluun
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Kirjaudu ulos
+ 2. Päivitä sivu
+ 3. Kirjaudu takaisin sisään
+ 4. Toista x kertaa
+ 
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+Ei huomioita
 
 ### Testin lopputilanne (End-State)
-
+Uloskirjautuminen onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Onnistui
